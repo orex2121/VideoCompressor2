@@ -9,6 +9,22 @@
 </p>
 
 <p align="center">
+  🚀 <strong>Portable VideoCompressor2 / Готовая portable-сборка</strong><br />
+  <a href="../../releases"><strong>Open GitHub Releases / Открыть GitHub Releases</strong></a><br />
+  Download <code>VideoCompressor2-v1.0.0.7z</code>, extract the archive, and run <code>video-compressor.exe</code>.<br />
+  Скачайте <code>VideoCompressor2-v1.0.0.7z</code>, распакуйте архив и запустите <code>video-compressor.exe</code>.
+</p>
+
+<h3 align="center">🎬 Video Review / Видеообзор</h3>
+
+<p align="center">
+  <a href="https://youtu.be/JqFWdwJb38o">
+    <img src="https://img.youtube.com/vi/JqFWdwJb38o/maxresdefault.jpg" alt="Stable Video Compressor video review" width="900" />
+  </a><br />
+  <a href="https://youtu.be/JqFWdwJb38o"><strong>▶ Watch on YouTube / Смотреть на YouTube</strong></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/version-1.6.35-43D3B3?style=flat-square" alt="Version 1.6.35" />
   <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square" alt="Platform: Windows" />
   <img src="https://img.shields.io/badge/language-Rust-DEA584?style=flat-square" alt="Language: Rust" />
@@ -48,7 +64,7 @@
 
 Choose one of these options:
 
-1. **Ready-made portable build (recommended):** Download the latest archive from [GitHub Releases](../../releases), extract it to a writable folder, keep `video-compressor.exe` and `ffmpeg.exe` together, and run `video-compressor.exe`.
+1. **Ready-made portable build (recommended):** Open [GitHub Releases](../../releases), download `VideoCompressor2-v1.0.0.7z`, extract it to a writable folder, and run `video-compressor.exe` from the extracted folder. Keep it together with the bundled `ffmpeg.exe`.
 2. **Build from source:** Install Rust 1.100 or newer, clone the repository, and run:
 
 ```powershell
@@ -120,7 +136,7 @@ FFmpeg and Rust dependencies are distributed under their respective licenses. Co
 
 Выберите один из вариантов:
 
-1. **Готовая portable-сборка (рекомендуется):** Скачайте последний архив на странице [GitHub Releases](../../releases), распакуйте его в доступную для записи папку, не разделяйте `video-compressor.exe` и `ffmpeg.exe`, затем запустите `video-compressor.exe`.
+1. **Готовая portable-сборка (рекомендуется):** Откройте [GitHub Releases](../../releases), скачайте `VideoCompressor2-v1.0.0.7z`, распакуйте его в доступную для записи папку и запустите `video-compressor.exe` из распакованной папки. Не разделяйте его с комплектным `ffmpeg.exe`.
 2. **Сборка из исходников:** Установите Rust 1.100 или новее, клонируйте репозиторий и выполните:
 
 ```powershell
