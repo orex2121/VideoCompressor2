@@ -1,0 +1,9 @@
+/target/
+/dist/
+/tmp-*/
+config.json
+*.pdb
+*.log
+.idea/
+.vscode/
+
